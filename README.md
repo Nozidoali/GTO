@@ -32,15 +32,11 @@ prints the T-count before and after. `--max-iters 1` stops after one iteration, 
 As a library:
 
 ```python
-from gto import Circuit, PauliRotation, optimize, pcdc
+from gto import Circuit, optimize
 
 circuit = Circuit.read_qasm("input.qasm")
 optimized, trace = optimize(circuit)   # trace holds the T-count of every iteration
 optimized.write_qasm("optimized.qasm")
-
-U = [PauliRotation(p, 1) for p in ("ZII", "ZIZ", "IZI", "IZZ")]   # angles in units of pi/4
-V = [PauliRotation(p, 1) for p in ("XII", "-XIZ", "XXI", "-XXZ")]
-pcdc(U, V)   # ('YES', 2): the two blocks commute, so they may swap
 ```
 
 An input has at most 64 qubits and the gates `id h x y z s sdg t tdg cx cz swap` and `rz`.
