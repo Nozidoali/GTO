@@ -1,0 +1,2 @@
+recursive-include gto/src *.cpp
+recursive-include gto/include *.hpp

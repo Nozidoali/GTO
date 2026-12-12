@@ -1,0 +1,194 @@
+{
+ "product_n4_s0": {
+  "sample": 0,
+  "recipe": "idplus",
+  "n": 4,
+  "t_in": 316,
+  "t_ref": 4,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n4_s1": {
+  "sample": 1,
+  "recipe": "idplus",
+  "n": 4,
+  "t_in": 316,
+  "t_ref": 4,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n4_s2": {
+  "sample": 2,
+  "recipe": "idplus",
+  "n": 4,
+  "t_in": 316,
+  "t_ref": 4,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n4_s3": {
+  "sample": 3,
+  "recipe": "idplus",
+  "n": 4,
+  "t_in": 316,
+  "t_ref": 4,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n4_s4": {
+  "sample": 4,
+  "recipe": "idplus",
+  "n": 4,
+  "t_in": 316,
+  "t_ref": 4,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n4_s5": {
+  "sample": 5,
+  "recipe": "idplus",
+  "n": 4,
+  "t_in": 316,
+  "t_ref": 4,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n6_s0": {
+  "sample": 0,
+  "recipe": "idplus",
+  "n": 6,
+  "t_in": 494,
+  "t_ref": 6,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n6_s1": {
+  "sample": 1,
+  "recipe": "idplus",
+  "n": 6,
+  "t_in": 414,
+  "t_ref": 6,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n6_s2": {
+  "sample": 2,
+  "recipe": "idplus",
+  "n": 6,
+  "t_in": 478,
+  "t_ref": 6,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n6_s3": {
+  "sample": 3,
+  "recipe": "idplus",
+  "n": 6,
+  "t_in": 430,
+  "t_ref": 6,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n6_s4": {
+  "sample": 4,
+  "recipe": "idplus",
+  "n": 6,
+  "t_in": 478,
+  "t_ref": 6,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n6_s5": {
+  "sample": 5,
+  "recipe": "idplus",
+  "n": 6,
+  "t_in": 446,
+  "t_ref": 6,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n8_s0": {
+  "sample": 0,
+  "recipe": "idplus",
+  "n": 8,
+  "t_in": 592,
+  "t_ref": 8,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n8_s1": {
+  "sample": 1,
+  "recipe": "idplus",
+  "n": 8,
+  "t_in": 608,
+  "t_ref": 8,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n8_s2": {
+  "sample": 2,
+  "recipe": "idplus",
+  "n": 8,
+  "t_in": 528,
+  "t_ref": 8,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n8_s3": {
+  "sample": 3,
+  "recipe": "idplus",
+  "n": 8,
+  "t_in": 624,
+  "t_ref": 8,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n8_s4": {
+  "sample": 4,
+  "recipe": "idplus",
+  "n": 8,
+  "t_in": 528,
+  "t_ref": 8,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n8_s5": {
+  "sample": 5,
+  "recipe": "idplus",
+  "n": 8,
+  "t_in": 480,
+  "t_ref": 8,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n10_s0": {
+  "sample": 0,
+  "recipe": "idplus",
+  "n": 10,
+  "t_in": 642,
+  "t_ref": 10,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n10_s1": {
+  "sample": 1,
+  "recipe": "idplus",
+  "n": 10,
+  "t_in": 578,
+  "t_ref": 10,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n10_s2": {
+  "sample": 2,
+  "recipe": "idplus",
+  "n": 10,
+  "t_in": 674,
+  "t_ref": 10,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n10_s3": {
+  "sample": 3,
+  "recipe": "idplus",
+  "n": 10,
+  "t_in": 562,
+  "t_ref": 10,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n10_s4": {
+  "sample": 4,
+  "recipe": "idplus",
+  "n": 10,
+  "t_in": 610,
+  "t_ref": 10,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ },
+ "product_n10_s5": {
+  "sample": 5,
+  "recipe": "idplus",
+  "n": 10,
+  "t_in": 626,
+  "t_ref": 10,
+  "model": "exact Clifford+T with stabilizer ancillas and Pauli measurements (stabilizer nullity)"
+ }
+}
