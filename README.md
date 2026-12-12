@@ -26,9 +26,8 @@ python -m gto benchmarks/teko/idplus/product_n4_s0.qasm optimized.qasm
 ```
 
 The build needs a C++17 compiler with OpenMP. The command writes the optimized circuit and
-prints the T-count before and after. `--oracle mcr` and `--oracle commute` use weaker tests
-for a swap of blocks, `--max-iters 1` stops after one iteration, and `--restarts` and `--seed`
-choose the searches.
+prints the T-count before and after. `--max-iters 1` stops after one iteration, and
+`--restarts` and `--seed` choose the searches.
 
 As a library:
 
@@ -48,16 +47,17 @@ An input has at most 64 qubits and the gates `id h x y z s sdg t tdg cx cz swap`
 An `rz` angle that is no multiple of pi/4 stays a free angle, and the T-count then counts
 the rotations that are not Clifford.
 
-## Configuration
+## TEKO
 
-Every knob lives in `gto/constant.py`: the limits of the swap test
-(`MAX_RHO`, `MAX_SECTORS`), the weight of the potential that guides the reordering
-(`WEIGHT`), the windows of a long circuit (`LONG`, `WINDOW`), the search (`PATIENCE`,
-`SEED`, `RESTARTS`) and the verification. `optimize(...)` takes the oracle, the number of
-iterations, the seed and the restarts as keyword arguments for one call.
+TEKO is a benchmark of circuits whose optimal T-count is known. A circuit starts as one T
+gate on every qubit, which no circuit with the same unitary can beat, and hides them behind
+identities, so an optimizer is at the optimum exactly when it gets back to the number of
+qubits. The identities sit inside one block of commuting rotations in `id0`, across one
+block in `id1`, and across several blocks in `idplus`.
 
-`benchmarks/teko/` holds 72 TEKO circuits, whose optimal T-count is known: one T gate per
-qubit hidden behind identities. `python teko.py` writes them again; see `benchmarks/README.md`.
+`benchmarks/teko/` holds 72 circuits on 4 to 10 qubits with 252 to 674 T gates each. GTO
+reaches the optimum on all of them. `python teko.py` writes them again, and `--qubits`,
+`--samples` and `--classes` choose others; see `benchmarks/README.md`.
 
 ## Citation
 
